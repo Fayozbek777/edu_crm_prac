@@ -12,6 +12,7 @@ import CoursesPage from "../../pages/CoursesPage/CoursesPage";
 import TeachersPage from "../../pages/TeachersPage/TeachersPage";
 import GroupsPage from "../../pages/GroupsPage/GroupsPage";
 import { EnrollmentsPage } from "../../pages/EnrollmentsPage/EnrollmentsPage";
+import LeadsPage from "../../pages/LeadsPage/LeadsPage";
 
 export const router = createBrowserRouter([
   {
@@ -30,11 +31,12 @@ export const router = createBrowserRouter([
     children: [
       { path: "/", element: <Navigate to="/dashboard" replace /> },
       { path: "/dashboard", element: <DashboardPage /> },
-      { path: "/students", element: <StudentsPage /> }, // ✅ добавлено
-      { path: "/courses", element: <CoursesPage /> }, // ✅ добавлено
-      { path: "/teachers", element: <TeachersPage /> }, // ✅ добавлено
-      { path: "/groups", element: <GroupsPage /> }, // ✅ добавлено
-      { path: "/enrollments", element: <EnrollmentsPage /> }, // ✅ добавлено
+      { path: "/students", element: <StudentsPage /> },
+      { path: "/courses", element: <CoursesPage /> },
+      { path: "/teachers", element: <TeachersPage /> },
+      { path: "/groups", element: <GroupsPage /> },
+      { path: "/enrollments", element: <EnrollmentsPage /> },
+      { path: "/leads", element: <LeadsPage /> },
     ],
   },
   {
