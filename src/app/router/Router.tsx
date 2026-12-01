@@ -13,6 +13,7 @@ import TeachersPage from "../../pages/TeachersPage/TeachersPage";
 import GroupsPage from "../../pages/GroupsPage/GroupsPage";
 import { EnrollmentsPage } from "../../pages/EnrollmentsPage/EnrollmentsPage";
 import LeadsPage from "../../pages/LeadsPage/LeadsPage";
+import PaymentsPage from "../../pages/PaymentsPage/PaymentsPage";
 
 export const router = createBrowserRouter([
   {
@@ -37,6 +38,7 @@ export const router = createBrowserRouter([
       { path: "/groups", element: <GroupsPage /> },
       { path: "/enrollments", element: <EnrollmentsPage /> },
       { path: "/leads", element: <LeadsPage /> },
+      { path: "/payments", element: <PaymentsPage /> },
     ],
   },
   {
@@ -44,7 +46,7 @@ export const router = createBrowserRouter([
     element: (
       <div className="min-h-dvh flex flex-col items-center justify-center bg-gray-50 px-4 text-center">
         <p className="text-6xl font-bold text-gray-300 mb-2">404</p>
-        <p className="text-gray-600 mb-6">Страница не найдена</p>
+        <p className="text-gray-600 mb-6">Страница не найдена fuck you</p>
         <a
           href="/dashboard"
           className="px-4 py-2 rounded-lg bg-blue-600 text-white text-sm font-medium hover:bg-blue-700 transition-colors"
