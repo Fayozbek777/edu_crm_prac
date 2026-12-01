@@ -1,4 +1,3 @@
-// Student
 export const STUDENT_STATUS = {
   ACTIVE: "Активен",
   FROZEN: "Заморожен",
@@ -7,7 +6,6 @@ export const STUDENT_STATUS = {
 } as const;
 export type StudentStatus = keyof typeof STUDENT_STATUS;
 
-// Course
 export const COURSE_LEVEL = {
   BEGINNER: "Начальный",
   INTERMEDIATE: "Средний",
@@ -15,7 +13,6 @@ export const COURSE_LEVEL = {
 } as const;
 export type CourseLevel = keyof typeof COURSE_LEVEL;
 
-// Group
 export const GROUP_STATUS = {
   RECRUITING: "Набор",
   ACTIVE: "Идёт",
@@ -24,31 +21,30 @@ export const GROUP_STATUS = {
 } as const;
 export type GroupStatus = keyof typeof GROUP_STATUS;
 
-// Payment
 export const PAYMENT_METHOD = {
   CASH: "Наличные",
   CARD: "Карта",
   TRANSFER: "Перевод",
   ONLINE: "Онлайн",
 } as const;
+export type PaymentMethod = keyof typeof PAYMENT_METHOD;
 
-// Payment
 export const PAYMENT_STATUS = {
   PENDING: "Ожидает",
   PAID: "Оплачен",
   REFUNDED: "Возврат",
   FAILED: "Ошибка",
 } as const;
+export type PaymentStatus = keyof typeof PAYMENT_STATUS;
 
-// Attendance
 export const ATTENDANCE_STATUS = {
   PRESENT: "Присутствовал",
   ABSENT: "Отсутствовал",
   LATE: "Опоздал",
   EXCUSED: "По уваж. причине",
 } as const;
+export type AttendanceStatus = keyof typeof ATTENDANCE_STATUS;
 
-// Lead
 export const LEAD_STATUS = {
   NEW: "Новая",
   CONTACTED: "Связались",
@@ -56,8 +52,8 @@ export const LEAD_STATUS = {
   CONVERTED: "Записан",
   LOST: "Отказ",
 } as const;
+export type LeadStatus = keyof typeof LEAD_STATUS;
 
-// Lead source zb uje
 export const LEAD_SOURCE = {
   INSTAGRAM: "Instagram",
   TELEGRAM: "Telegram",
@@ -66,6 +62,7 @@ export const LEAD_SOURCE = {
   REFERRAL: "Рекомендация",
   OTHER: "Другое",
 } as const;
+export type LeadSource = keyof typeof LEAD_SOURCE;
 
 export function toOptions<T extends Record<string, string>>(obj: T) {
   return (Object.keys(obj) as (keyof T)[]).map((v) => ({
