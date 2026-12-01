@@ -13,6 +13,7 @@ import TeachersPage from "../../pages/TeachersPage/TeachersPage";
 import GroupsPage from "../../pages/GroupsPage/GroupsPage";
 import { EnrollmentsPage } from "../../pages/EnrollmentsPage/EnrollmentsPage";
 import LeadsPage from "../../pages/LeadsPage/LeadsPage";
+import PaymentsPage from "../../pages/PaymentsPage/PaymentsPage";
 
 export const router = createBrowserRouter([
   {
@@ -37,6 +38,7 @@ export const router = createBrowserRouter([
       { path: "/groups", element: <GroupsPage /> },
       { path: "/enrollments", element: <EnrollmentsPage /> },
       { path: "/leads", element: <LeadsPage /> },
+      { path: "/payments", element: <PaymentsPage /> },
     ],
   },
   {
