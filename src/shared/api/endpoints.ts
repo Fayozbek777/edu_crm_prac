@@ -64,7 +64,7 @@ export const endpoints = {
   },
   attendance: {
     getAttendances: "/attendance/",
-    pointAttendance: "/attendance/",
+    addAttedance: "/attendance/",
     getAttendance: (id: number) => `/attendance/${id}/`,
     AttendancesFullUpdate: (id: number) => `/attendance/${id}/`,
     AttendancesPartlyUpdate: (id: number) => `/attendance/${id}/`,
